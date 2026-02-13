@@ -1,0 +1,12 @@
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Temporary Files
+temp_mashup/
+*.mp3
+*.zip
+
+# Environment Variables (if used)
+.env
